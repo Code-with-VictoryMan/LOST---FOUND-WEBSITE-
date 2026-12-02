@@ -7,9 +7,9 @@ A responsive, database-driven full-stack web application designed for Sai Univer
 
 ---
 
-## Author & About Me
+## About Me
 
-- **Name:** SAI SRAVAN V
+- **Name:** SAI SRAVAN VELPULA
 - **Roll Number:** `250200330`
 - **Program:** Bachelor of Technology (B.Tech) CSE – Third Semester
 - **Department:** School of Computing & Data Science
