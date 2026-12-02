@@ -19,8 +19,8 @@ A responsive, database-driven full-stack web application designed for Sai Univer
 
 ---
 
-> [!IMPORTANT]
-> ### 🌐 Where to Find Frontend HTML Files
+
+> ### Where to Find Frontend HTML Files
 > All frontend HTML templates and static assets are located inside the **`public/`** directory:
 > - **[`public/index.html`](public/index.html)**: Main campus portal interface (search & filter feed, report submission modals, smart camera item scanner, and menu drawer).
 > - **[`public/dashboard.html`](public/dashboard.html)**: Personal user dashboard (my reports, claim verification tracking) and Campus Administrative Analytics console with Chart.js charts.
