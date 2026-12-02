@@ -2,6 +2,23 @@
 
 A responsive, database-driven full-stack web application designed for Sai University students and faculty to report lost or found belongings, search listings, submit ownership verification claims, track recovery requests, and scan found items to locate owners.
 
+- **Live Deployment (Render):** https://lost-found-website-sai-university.onrender.com/
+- **GitHub Repository:** https://github.com/Code-with-VictoryMan/LOST---FOUND-WEBSITE-
+
+---
+
+## Author & About Me
+
+- **Name:** SAI SRAVAN V
+- **Roll Number:** `250200330`
+- **Program:** Bachelor of Technology (B.Tech) CSE – Third Semester
+- **Department:** School of Computing & Data Science
+- **University:** Sai University, Chennai, Tamil Nadu, India
+- **Course:** Web Technology & Internet Programming (Guided by **Rupam Sah**)
+- **About:** I am a B.Tech Computer Science & Engineering student at Sai University passionate about full-stack web development, RESTful API design, cloud deployment, and building practical campus software solutions. This Campus Lost & Found Portal was independently designed, developed, tested, and deployed as an end-to-end production application.
+
+---
+
 > [!IMPORTANT]
 > ### 🌐 Where to Find Frontend HTML Files
 > All frontend HTML templates and static assets are located inside the **`public/`** directory:
@@ -103,4 +120,4 @@ Open **`http://localhost:5000`** in your browser.
 ---
 
 ## Postman API Testing
-Import `lost_and_found_tests.json` into Postman to run all 11 automated test cases against `http://localhost:5000`.
+Import [`postman_collection.json`](postman_collection.json) and [`postman_environment.json`](postman_environment.json) into Postman (or run via Newman CLI) to execute all **18 API requests and 25 automated assertions** against either `http://localhost:5000` or the live Render URL (`https://lost-found-website-sai-university.onrender.com/`). Full testing evidence is available in [`POSTMAN_TESTING_EVIDENCE.pdf`](POSTMAN_TESTING_EVIDENCE.pdf).
